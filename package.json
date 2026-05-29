@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "devDependencies": {
-    "react-native-scripts": "1.14.0",
-    "jest-expo": "~27.0.0",
+    "react-native-scripts": "2.0.1",
+    "jest-expo": "~56.0.4",
     "react-test-renderer": "16.3.1"
   },
   "main": "./node_modules/react-native-scripts/build/bin/crna-entry.js",
@@ -19,9 +19,9 @@
     "preset": "jest-expo"
   },
   "dependencies": {
-    "expo": "^27.1.1",
-    "mura.js": "^1.0.80",
+    "expo": "^56.0.8",
+    "mura.js": "^1.0.415",
     "react": "16.3.1",
-    "react-native": "~0.55.2"
+    "react-native": "~0.85.3"
   }
 }
